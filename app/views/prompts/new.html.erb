@@ -1,0 +1,8 @@
+<%= simple_form_for @prompt do |p| %>
+  <%= p.input :question %>
+  <%= p.submit %>
+<% end %>
+<% @prompts.each do |prompt| %>
+<%= prompt.question %>
+<%= prompt.answer %>
+<% end %>
